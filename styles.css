@@ -581,6 +581,10 @@ button {
   font-weight: 650;
 }
 
+.insight-empty-slot {
+  min-height: clamp(360px, 42vw, 680px);
+}
+
 .insight-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.75fr);
