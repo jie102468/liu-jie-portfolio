@@ -704,6 +704,10 @@ button {
   background: white;
 }
 
+.featured-empty-slot {
+  min-height: clamp(280px, 34vw, 520px);
+}
+
 .viral-rail {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
