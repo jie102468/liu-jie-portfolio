@@ -615,6 +615,10 @@ button {
   font-weight: 650;
 }
 
+.insight-empty-slot {
+  min-height: clamp(360px, 42vw, 680px);
+}
+
 .insight-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.75fr);
@@ -2014,73 +2018,7 @@ button {
             <p>先确认谁在看、他们关心什么，再决定选题表达和证据密度。</p>
           </header>
 
-          <div class="insight-layout">
-            <div class="insight-media-stack">
-              <figure class="media-figure wide-shot">
-                <button
-                  class="image-button"
-                  type="button"
-                  data-lightbox
-                  data-full="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_overview.jpg"
-                  data-caption="受众概览截图"
-                >
-                  <img
-                    src="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_overview.jpg"
-                    alt="受众地区、城市层级、性别和年龄概览截图"
-                    loading="lazy"
-                  />
-                </button>
-                <figcaption><span>受众概览｜截图来源一</span></figcaption>
-              </figure>
-              <div class="compact-media-grid mobile-scroll-rail">
-                <figure class="media-figure wide-shot">
-                  <button
-                    class="image-button"
-                    type="button"
-                    data-lightbox
-                    data-full="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_city.jpg"
-                    data-caption="流量来源与内容类目截图"
-                  >
-                    <img
-                      src="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_city.jpg"
-                      alt="流量来源和内容类目截图"
-                      loading="lazy"
-                    />
-                  </button>
-                  <figcaption><span>流量与类目｜截图来源二</span></figcaption>
-                </figure>
-                <figure class="media-figure wide-shot">
-                  <button
-                    class="image-button"
-                    type="button"
-                    data-lightbox
-                    data-full="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_detail.jpg"
-                    data-caption="受众详细画像截图"
-                  >
-                    <img
-                      src="https://cdn.jsdelivr.net/gh/jie102468/liu-jie-portfolio@main/assets/audience_detail.jpg"
-                      alt="受众性别、年龄、地区、城市层级和兴趣详情截图"
-                      loading="lazy"
-                    />
-                  </button>
-                  <figcaption><span>详细画像｜截图来源三</span></figcaption>
-                </figure>
-              </div>
-            </div>
-
-            <div class="insight-copy">
-              <p class="insight-lead">不同来源下仍能看到较稳定的共同特征：</p>
-              <ul class="evidence-list">
-                <li><strong>年龄</strong><span>31—40岁为核心人群，家长决策特征明显。</span></li>
-                <li><strong>性别</strong><span>男性用户占比较高，但不同截图比例存在差异。</span></li>
-                <li><strong>地区</strong><span>广东、江苏、浙江等地区较集中。</span></li>
-                <li><strong>需求</strong><span>关注预算、风险、孩子适配与未来路线。</span></li>
-              </ul>
-              <p class="source-note">
-                三组数据来自不同平台或时间，页面分别展示，不合并计算具体比例。
-              </p>
-            </div>
-          </div>
+          <div class="insight-empty-slot" aria-hidden="true"></div>
 
           <div class="research-block" id="competitor">
             <header class="subsection-heading">
