@@ -685,6 +685,10 @@ button {
   border-top: 1px solid var(--line);
 }
 
+.case-empty-slot {
+  min-height: clamp(280px, 32vw, 500px);
+}
+
 .research-metrics {
   display: grid;
   grid-template-columns: 0.5fr 0.5fr 1.5fr;
@@ -2180,68 +2184,9 @@ button {
                 <p class="section-number">05</p>
                 <h2>三条爆款拆解</h2>
               </div>
-              <p>同一套拆解方法：选题、受众、开场、结构、互动动机。</p>
             </header>
 
-            <div class="case-tabs" role="tablist" aria-label="选择爆款案例">
-              <button id="tab-region" type="button" role="tab" aria-selected="true" aria-controls="case-region" data-case-tab="region">
-                留学地区标签
-                <span>4.4万赞</span>
-              </button>
-              <button id="tab-school" type="button" role="tab" aria-selected="false" aria-controls="case-school" data-case-tab="school">
-                清华与麻省理工
-                <span>3.1万赞</span>
-              </button>
-              <button id="tab-career" type="button" role="tab" aria-selected="false" aria-controls="case-career" data-case-tab="career">
-                投行第一学历
-                <span>2.1万赞</span>
-              </button>
-            </div>
-
-            <article class="case-panel" id="case-region" role="tabpanel" aria-labelledby="tab-region" data-case-panel="region">
-              <div class="case-title">
-                <p>案例一</p>
-                <h3>一句话概括每个留学地区的特点</h3>
-                <p>用极短标签压缩地区差异，让观众快速对号入座并主动纠错。</p>
-              </div>
-              <dl class="analysis-grid">
-                <div><dt>选题</dt><dd>留学地区一句话标签，以强对比制造记忆点。</dd></div>
-                <div><dt>受众</dt><dd>择校学生、在读留学生和留学家长。</dd></div>
-                <div><dt>开场</dt><dd>直接抛出尖锐标签，几秒内建立冲突。</dd></div>
-                <div><dt>结构</dt><dd>地区短标签连续推进，最后用争议判断收口。</dd></div>
-                <div><dt>互动动机</dt><dd>观众会认领地区、纠正判断、补充例子或转发给同类人群。</dd></div>
-              </dl>
-            </article>
-
-            <article class="case-panel" id="case-school" role="tabpanel" aria-labelledby="tab-school" data-case-panel="school" hidden>
-              <div class="case-title">
-                <p>案例二</p>
-                <h3>清华和麻省理工，到底哪个学校更难进</h3>
-                <p>不只比较录取难度，而是解释两种完全不同的筛选机制。</p>
-              </div>
-              <dl class="analysis-grid">
-                <div><dt>选题</dt><dd>中国顶尖高校与世界名校的正面对比。</dd></div>
-                <div><dt>受众</dt><dd>留学家长、学生和教育观点讨论人群。</dd></div>
-                <div><dt>开场</dt><dd>“这两个的难，根本不在一个世界。”</dd></div>
-                <div><dt>结构</dt><dd>提出比较、解释清华的显性难度、再说明麻省理工的隐性筛选。</dd></div>
-                <div><dt>互动动机</dt><dd>观众会选择阵营、反驳观点、收藏数据或转发讨论。</dd></div>
-              </dl>
-            </article>
-
-            <article class="case-panel" id="case-career" role="tabpanel" aria-labelledby="tab-career" data-case-panel="career" hidden>
-              <div class="case-title">
-                <p>案例三</p>
-                <h3>为什么头部投行卡第一学历</h3>
-                <p>先让观众代入被拒者，再补充行业逻辑与可选择的替代路径。</p>
-              </div>
-              <dl class="analysis-grid">
-                <div><dt>选题</dt><dd>双非本科与名校硕士进入头部投行前台的学历门槛。</dd></div>
-                <div><dt>受众</dt><dd>金融求职者、升学规划学生及关注就业结果的家长。</dd></div>
-                <div><dt>开场</dt><dd>直接使用拒绝句：“你的第一学历是双非，我们这个投行前台肯定不行。”</dd></div>
-                <div><dt>结构</dt><dd>被拒、追问原因、拆行业逻辑、呈现冲突、给出其他选择。</dd></div>
-                <div><dt>互动动机</dt><dd>观众会讨论公平性、分享自身经历，并重新评估升学与求职路径。</dd></div>
-              </dl>
-            </article>
+            <div class="case-empty-slot" aria-hidden="true"></div>
           </div>
         </div>
       </section>
